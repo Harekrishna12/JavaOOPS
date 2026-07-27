@@ -1,7 +1,7 @@
 import java.util.Objects;
 import java.util.Scanner;
 
-public class MiniBank {
+public class MiniBank{
 
     public static void main(String[] args) {
         BankInfo bankInfo = new BankInfo("MiniBank", "Downtown Branch");

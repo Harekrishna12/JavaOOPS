@@ -1,4 +1,4 @@
-public class Driver {
+public class Driver{
     public static void main(String[] args) {
         Card[] cards = new Card[4];
         int cardCount = 0;

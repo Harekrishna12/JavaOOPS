@@ -1,6 +1,6 @@
 import java.util.Objects;
 
-public class Fraction {
+public class Fraction{
     private final int num;
     private final int den;
 

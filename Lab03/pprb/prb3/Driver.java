@@ -1,4 +1,4 @@
-public class Driver {
+public class Driver{
     public static void main(String[] args) {
         Fraction first = new Fraction(1, 2);
         Fraction second = new Fraction(2, 4);

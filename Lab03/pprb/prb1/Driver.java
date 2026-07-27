@@ -1,4 +1,4 @@
-public class Driver {
+public class Driver{
     public static void main(String[] args) {
         Point[] points = {
             new Point(1, 2),
