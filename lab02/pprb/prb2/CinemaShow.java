@@ -50,5 +50,6 @@ public class CinemaShow {
         System.out.println("Book 8: " + show.book(8) + ", Seats: " + show.getSeatsAvailable());
 
         System.out.println("Total Booked: " + CinemaShow.getTotalBooked());
+        
     }
 }
