@@ -5,8 +5,8 @@ public class Driver {
         Scanner input = new Scanner(System.in);
 
         String[] logs = {
-            "10:05 alice Hello there",
-            "10:06 bob I am in class",
+            "10:05 tirth Hello bro",
+            "10:06 kavya I am in class come fast",
             "badline"
         };
 
