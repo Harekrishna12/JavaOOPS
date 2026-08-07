@@ -7,6 +7,7 @@ public class Driver {
         String[] logs = {
             "10:56 tirth Hello bro",
             "13:06 kavya I am in class come fast",
+            "17:50 hareii i have to go home as fast as possible",
             "badline"
         };
 
