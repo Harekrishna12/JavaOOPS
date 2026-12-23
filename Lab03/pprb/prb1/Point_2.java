@@ -1,6 +1,6 @@
 import java.util.Objects;
 
-public class Point {
+public class Point_2{
     private final int x;
     private final int y;
 
